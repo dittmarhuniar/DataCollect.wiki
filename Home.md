@@ -1,6 +1,6 @@
-Welcome to the Datensammeln wiki!
+### **Welcome to the Datensammeln wiki!**
 
-GIT-Trainung unter Anleitung von Robin SChleser
+GIT-Trainung unter Anleitung von Robin SChleser,
 Projektwunsch von dh am 17.6.2023
 
 Projektziel:
