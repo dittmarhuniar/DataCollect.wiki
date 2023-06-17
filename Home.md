@@ -14,6 +14,7 @@ Ziel:
 Überwachung einer Kontrollumgebung um Veränderungen im Vergleich zu erkennen.
 
 
+
 ### Beispiele:
 ### - Temperaturmanagement
   Temperaturen außerhalb und innerhalb eines Hauses überwachen. Gibt es zum Beispiel
@@ -29,4 +30,5 @@ oder:
 - können die Messwerte automatisch in einer Datenbank gespeichert werden
 - kann das Programmsystem automatisiert Handlungshinweise geben, die zu Benutzeraktivitäten führen
 - können durch Aktoren automatisch steuernde Eingriffe erfolgen 
+-    ...
 
