@@ -1,6 +1,6 @@
 ### **Welcome to the Datensammeln wiki!**
 
-## GIT-Trainung unter Anleitung von Robin Schleser,
+### GIT-Trainung unter Anleitung von Robin Schleser,
 Projektwunsch von dh am 17.6.2023
 
 ### Projektziel:
@@ -16,7 +16,7 @@ Ziel:
 Beispiele:
 ### - Temperaturmanagement
   Temperaturen außerhalb und innerhalb eines Hauses überwachen. Gibt es zum Beispiel
-  in einem sonnenbeschienen Wintergarten Überschusswärme, so kann diese in das Haus
+  in einem sonnenbeschienenen Wintergarten Überschusswärme, so kann diese in das Haus
   geleitet werden, um Heizenergie zu sparen,
 oder:
 ### - Wassermanagement
