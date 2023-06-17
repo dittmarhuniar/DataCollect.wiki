@@ -11,7 +11,7 @@ Mehrere Sensoren, jeweils ein Pico-W, erfassen laufend Messwerte.
 Diese werden auf einer Webseite gleichzeitig dargestellt, mit Vergleichsmöglichkeit.
 
 Ziel: 
-Überwachung einer Kontrollumgebung um Veränderungen im Vergleich darzustellen.
+Überwachung einer Kontrollumgebung um Veränderungen im Vergleich zu erkennen.
 
 Beispiele:
 ### - Temperaturmanagement
