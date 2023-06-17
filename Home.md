@@ -12,7 +12,7 @@ Diese werden auf einer Webseite gleichzeitig dargestellt, mit Vergleichsmöglich
 
 Ziel: 
 Überwachung einer Kontrollumgebung um Veränderungen im Vergleich zu erkennen.
-`br`
+
 ### Beispiele:
 ### - Temperaturmanagement
   Temperaturen außerhalb und innerhalb eines Hauses überwachen. Gibt es zum Beispiel
