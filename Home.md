@@ -1,9 +1,9 @@
 ### **Welcome to the Datensammeln wiki!**
 
-GIT-Trainung unter Anleitung von Robin Schleser,
+## GIT-Trainung unter Anleitung von Robin Schleser,
 Projektwunsch von dh am 17.6.2023
 
-Projektziel:
+### Projektziel:
 Webbasiertes Programmsystem unter Verwendung mehrerer Pico-W-Sensoren
 
 Funktion:
