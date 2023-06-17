@@ -14,17 +14,17 @@ Ziel:
 Überwachung einer Kontrollumgebung um Veränderungen im Vergleich darzustellen.
 
 Beispiele:
-- Temperaturmanagement
+### - Temperaturmanagement
   Temperaturen außerhalb und innerhalb eines Hauses überwachen. Gibt es zum Beispiel
   in einem sonnenbeschienen Wintergarten Überschusswärme, so kann diese in das Haus
   geleitet werden, um Heizenergie zu sparen,
 oder:
-- Wassermanagement
+### - Wassermanagement
 - Überwachung von Füllständen mehrerer Regenwassertanks, um Wasserzuflüsse zu jenem
   Tank zu leiten, welcher noch leer/am geringsten gefüllt ist. 
 - Bewässerung von Pflanzen aufgrund der Anzeige von Feuchtigkeitssensoren
 
-In erweiterter Funktion 
+### In erweiterter Funktion 
 - können die Messwerte automatisch in einer Datenbank gespeichert werden
 - kann das Programmsystem automatisiert Handlungshinweise geben, die zu Benutzeraktivitäten führen
 - können durch Aktoren automatisch steuernde Eingriffe erfolgen 
