@@ -13,7 +13,8 @@ Diese werden auf einer Webseite gleichzeitig dargestellt, mit Vergleichsmöglich
 Ziel: 
 Überwachung einer Kontrollumgebung um Veränderungen im Vergleich zu erkennen.
 
-Beispiele:
+
+### Beispiele:
 ### - Temperaturmanagement
   Temperaturen außerhalb und innerhalb eines Hauses überwachen. Gibt es zum Beispiel
   in einem sonnenbeschienenen Wintergarten Überschusswärme, so kann diese in das Haus
