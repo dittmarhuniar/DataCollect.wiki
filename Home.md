@@ -7,7 +7,7 @@ Projektwunsch von dh am 17.6.2023
 Webbasiertes Programmsystem unter Verwendung mehrerer Pico-W-Sensoren
 
 Funktion:
-Mehrere Sensoren, jeweils ein Pico-W, erfassen laufend Messwerte.
+Mehrere Sensoren, jeweils ein Pico-W mit DS18B20, erfassen laufend Messwerte.
 Diese werden auf einer Webseite gleichzeitig dargestellt, mit Vergleichsmöglichkeit.
 
 Ziel: 
